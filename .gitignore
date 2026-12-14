@@ -1,3 +1,7 @@
 .DS_Store
 app
 *.o
+
+.idea/
+lib/
+build_ninja/

@@ -26,6 +26,13 @@ int main() {
         {"insertion_sort_binary", biv::insertion_sort_binary},
 
         {"shell_sort_gapped", biv::shell_sort_gapped},
+
+        {"quick_sort_median", biv::quick_sort_median},
+        {"merge_sort", biv::merge_sort},
+        {"heap_sort", biv::heap_sort},
+        {"introsort", biv::introsort},
+        {"msd_sort", biv::msd_sort},
+        {"lsd_sort", biv::lsd_sort},
     };
 
     int size;
